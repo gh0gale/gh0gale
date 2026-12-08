@@ -19,50 +19,34 @@ FONT_DIR = ROOT / "assets" / "fonts"
 
 # key -> (css family, file, weight, style)
 FONTS = {
-    "display": ("YGDisplay", "fraunces-latin-600-normal.woff2", 600, "normal"),
-    "display5": ("YGDisplay", "fraunces-latin-500-normal.woff2", 500, "normal"),
-    "italic": ("YGDisplay", "fraunces-latin-400-italic.woff2", 400, "italic"),
-    "sans": ("YGSans", "ibm-plex-sans-latin-400-normal.woff2", 400, "normal"),
-    "sans5": ("YGSans", "ibm-plex-sans-latin-500-normal.woff2", 500, "normal"),
-    "sans6": ("YGSans", "ibm-plex-sans-latin-600-normal.woff2", 600, "normal"),
-    "mono": ("YGMono", "ibm-plex-mono-latin-400-normal.woff2", 400, "normal"),
-    "mono5": ("YGMono", "ibm-plex-mono-latin-500-normal.woff2", 500, "normal"),
+    "display": ("YGDisplay", "big-shoulders-display-latin-900-normal.woff2", 900, "normal"),
+    "display8": ("YGDisplay", "big-shoulders-display-latin-800-normal.woff2", 800, "normal"),
+    "sans": ("YGSans", "archivo-latin-400-normal.woff2", 400, "normal"),
+    "sans6": ("YGSans", "archivo-latin-600-normal.woff2", 600, "normal"),
+    "mono": ("YGMono", "jetbrains-mono-latin-400-normal.woff2", 400, "normal"),
+    "mono7": ("YGMono", "jetbrains-mono-latin-700-normal.woff2", 700, "normal"),
 }
 FALLBACK = {
-    "YGDisplay": "Georgia, 'Times New Roman', serif",
+    "YGDisplay": "'Arial Narrow', Impact, sans-serif",
     "YGSans": "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif",
     "YGMono": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
 }
 
-# Palette: warm ink + one amber accent (trading-desk restraint, not neon).
+# Market-screen palette: ink, paper, and the two colours every trader reads instantly.
 THEMES = {
     "dark": {
-        "surface": "#10151c",
-        "border": "#232b35",
-        "rule": "#1c232c",
-        "text": "#ebe6dc",
-        "muted": "#8f979f",
-        "faint": "#5c656e",
-        "accent": "#e2a54a",
-        "accent_soft": "#3a2e1b",
-        "up": "#7fb88f",
-        "chip": "#161d26",
-        "chip_border": "#2a333e",
-        "ramp": ["#e2a54a", "#7fb88f", "#7f9cc0", "#c98a6f", "#cbbf9a", "#77808a"],
+        "surface": "#0b0e11", "panel": "#12161b", "border": "#232a32", "rule": "#1a2027",
+        "grid": "#161b21", "text": "#eaecef", "muted": "#8b939e", "faint": "#5a636d",
+        "up": "#2ebd85", "down": "#e5505f", "up_soft": "#12291f", "chip": "#161b21",
+        "chip_border": "#262e37",
+        "ramp": ["#eaecef", "#2ebd85", "#8b939e", "#5c8dd6", "#d9a441", "#5a636d"],
     },
     "light": {
-        "surface": "#fbf9f5",
-        "border": "#e4ded3",
-        "rule": "#ece7de",
-        "text": "#1f1c17",
-        "muted": "#625d55",
-        "faint": "#9a948a",
-        "accent": "#a5620c",
-        "accent_soft": "#f3e6d0",
-        "up": "#2f7a4c",
-        "chip": "#f3efe8",
-        "chip_border": "#e0d9cc",
-        "ramp": ["#a5620c", "#3f7d57", "#4c6d96", "#a65a3c", "#8c7e52", "#6b6f75"],
+        "surface": "#fafafa", "panel": "#f2f3f5", "border": "#dfe2e6", "rule": "#e6e8eb",
+        "grid": "#eef0f2", "text": "#14171a", "muted": "#5b636d", "faint": "#9aa1a9",
+        "up": "#0a8f5a", "down": "#c8323f", "up_soft": "#dff3ea", "chip": "#f0f1f3",
+        "chip_border": "#dcdfe3",
+        "ramp": ["#14171a", "#0a8f5a", "#7a828c", "#2f63b8", "#b07d16", "#b6bcc3"],
     },
 }
 
@@ -121,6 +105,7 @@ class Doc:
         self.w, self.h, self.t, self.title = w, h, THEMES[theme], title
         self.parts: list[str] = []
         self.used: dict[str, set[str]] = {}
+        self.css = ""
 
     # -- primitives -------------------------------------------------------
     def c(self, name: str) -> str:
@@ -197,7 +182,7 @@ class Doc:
                 f"@font-face{{font-family:{fam};font-weight:{wt};font-style:{st};"
                 f"src:url(data:font/woff2;base64,{_subset_b64(key, chars)}) format('woff2');}}"
             )
-        style = "<style>" + "".join(faces) + "text{font-variant-numeric:tabular-nums lining-nums;}</style>"
+        style = "<style>" + "".join(faces) + "text{font-variant-numeric:tabular-nums lining-nums;}" + self.css + "</style>"
         return (
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" '
             f'viewBox="0 0 {self.w} {self.h}" role="img" aria-label="{escape(self.title)}">'

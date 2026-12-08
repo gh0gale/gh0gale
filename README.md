@@ -1,89 +1,57 @@
-<a href="https://portfolio-agent-gh0gale.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Yash Ghogale. I build data pipelines and AI agents, and keep the model downstream of logic you can test." src="assets/header-light.svg" width="100%">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/hero-dark.svg">
+  <img alt="Yash Ghogale, data and AI engineer. My GitHub contributions over the last 12 months drawn as a candlestick chart." src="assets/cards/hero-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/tape-dark.svg">
+  <img alt="Ticker of project figures: INVR 75 to 80 percent directional accuracy, CreaseIQ 2.5M deliveries indexed, SpendStream 87.8 percent classifier accuracy, Travelr 0.4 to 0.6 seconds per match." src="assets/cards/tape-light.svg" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://portfolio-agent-gh0gale.vercel.app/"><b>Portfolio</b></a> (ask my AI agent anything about my work)
-  &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/yash-ghogale/">LinkedIn</a>
-  &nbsp;·&nbsp; <a href="https://leetcode.com/u/gh0gale/">LeetCode</a>
-  &nbsp;·&nbsp; <a href="mailto:info.ghogale@gmail.com">info.ghogale@gmail.com</a>
-  &nbsp;·&nbsp; <a href="https://portfolio-agent-gh0gale.vercel.app/YashGhogale_Resume.pdf">Resume</a>
+<a href="https://portfolio-agent-gh0gale.vercel.app/"><b>Portfolio</b></a> &nbsp;/&nbsp;
+<a href="https://www.linkedin.com/in/yash-ghogale/">LinkedIn</a> &nbsp;/&nbsp;
+<a href="https://leetcode.com/u/gh0gale/">LeetCode</a> &nbsp;/&nbsp;
+<a href="https://portfolio-agent-gh0gale.vercel.app/YashGhogale_Resume.pdf">Resume</a> &nbsp;/&nbsp;
+<a href="mailto:info.ghogale@gmail.com">info.ghogale@gmail.com</a>
 </p>
 
-<br>
+I'm Yash, final year CS (Data Science) in Mumbai. I like problems where the data is messy and the answer has to be right: stock screens for the NSE, cricket stats for 7,500 matches, my own bank alerts. Lately that means LangGraph agents sitting on top of plain, testable code, so the model explains the result and the code computes it.
 
-I'm a final-year Computer Science (Data Science) student in Mumbai. Most of what I build sits where **data engineering meets LLM agents**: pipelines that turn messy sources into clean tables, deterministic logic that makes the actual decision, and agents that explain that decision without being trusted to make it.
-
-Before this, I spent a summer as an **Analyst Intern at Godrej Infotech**, consolidating records from 15+ business entities through SSIS pipelines with slowly changing dimensions and extending an SSAS OLAP cube for drill-down reporting.
+In 2025 I interned as an analyst at Godrej Infotech, moving 8k+ records a day through SSIS pipelines into an OLAP cube.
 
 <br>
-
-## Now building
-
-<a href="https://invr-drab.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/invr-dark.svg">
-    <img alt="INVR: quantitative analysis of NSE equities. 20+ indicators, 15 weighted gates, a 5-node LangGraph agent that narrates but never computes the verdict, 75 to 80 percent directional accuracy in a 2-year backtest." src="assets/projects/invr-light.svg" width="100%">
-  </picture>
-</a>
-
-<sub>**INVR** &nbsp; [Live demo](https://invr-drab.vercel.app/) · [Code](https://github.com/gh0gale/INVR) · For education only, not investment advice.</sub>
-
-<br>
-
-## Selected work
-
-<p>
-<a href="https://creaseiq-live.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/creaseiq-dark.svg"><img alt="CreaseIQ: a personalised cricket companion. A deterministic engine picks what matters to each fan using 2.5 million historical deliveries; Gemini only explains it, behind a grounding check." src="assets/projects/creaseiq-light.svg" width="49%"></picture></a>
-<a href="https://spend-stream-eight.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/spendstream-dark.svg"><img alt="SpendStream: turns UPI debit alert emails into a categorised monthly budget, 87.8 percent classification accuracy." src="assets/projects/spendstream-light.svg" width="49%"></picture></a>
-</p>
-
-<sub>**CreaseIQ** [Live](https://creaseiq-live.vercel.app/) &nbsp;&nbsp;|&nbsp;&nbsp; **SpendStream** [Live](https://spend-stream-eight.vercel.app/) · [Code](https://github.com/gh0gale/SpendStream)</sub>
-
-<p>
-<a href="https://github.com/gh0gale/Modern-Data-Lakehouse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/lakehouse-dark.svg"><img alt="Modern Data Lakehouse: a Databricks medallion pipeline with Auto Loader, Delta Live Tables and Unity Catalog." src="assets/projects/lakehouse-light.svg" width="49%"></picture></a>
-<a href="https://github.com/Sidd0712/travelr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/travelr-dark.svg"><img alt="Travelr: team app that matches commuters on overlapping routes; I built the A* train router and group trip timelines." src="assets/projects/travelr-light.svg" width="49%"></picture></a>
-</p>
-
-<sub>**Modern Data Lakehouse** [Code](https://github.com/gh0gale/Modern-Data-Lakehouse) &nbsp;&nbsp;|&nbsp;&nbsp; **Travelr** [Code](https://github.com/Sidd0712/travelr) · [Demo videos](https://drive.google.com/drive/folders/1e2dlqijZ8IGCVXQ24CwpYmZpz_TA4SIg)</sub>
-
-<br>
-
-## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Stack. Agents and LLMs: LangGraph, LangChain, ReAct, tool use, RAG, agent memory, evals, Groq, Gemini.  Data engineering: PySpark, Databricks, Delta Live Tables, medallion ETL, data modeling, SSIS, SSAS. ML: Transformers, NLP, text classification, backtesting. Backend: Python, SQL, FastAPI, REST, WebSockets, Node.js, Express, C++. Frontend: React, Next.js, TypeScript, Flutter. Storage and infra: PostgreSQL, Supabase, DuckDB, pgvector, ChromaDB, Redis, MongoDB, Firebase, AWS, Vercel, Git." src="assets/stack-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/watchlist-dark.svg">
+  <img alt="Watchlist of my projects with each one's key figure and a 52-week commit sparkline." src="assets/cards/watchlist-light.svg" width="100%">
 </picture>
+
+**INVR** [live](https://invr-drab.vercel.app/) · [code](https://github.com/gh0gale/INVR) &nbsp;|&nbsp;
+**CreaseIQ** [live](https://creaseiq-live.vercel.app/) · [code](https://github.com/gh0gale/CreaseIQ) &nbsp;|&nbsp;
+**SpendStream** [live](https://spend-stream-eight.vercel.app/) · [code](https://github.com/gh0gale/SpendStream) &nbsp;|&nbsp;
+**Lakehouse** [code](https://github.com/gh0gale/Modern-Data-Lakehouse) &nbsp;|&nbsp;
+**Travelr** [code](https://github.com/Sidd0712/travelr) · [demo](https://drive.google.com/drive/folders/1e2dlqijZ8IGCVXQ24CwpYmZpz_TA4SIg)
 
 <br>
 
-## Activity
+<a href="https://creaseiq-live.vercel.app/"><img alt="CreaseIQ: two fans watching the same match get different insights." src="https://github.com/gh0gale/CreaseIQ/blob/HEAD/frontend/public/og.png?raw=true" width="100%"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/signal-dark.svg">
-  <img alt="GitHub activity over the last 12 months: contributions, active days, streaks, weekly rhythm and the day of the week I ship most." src="assets/generated/signal-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/focus-dark.svg">
-  <img alt="Languages by code volume and the repositories that received the most commits in the last 12 months." src="assets/generated/focus-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-dark.svg">
-  <img alt="LeetCode problem-solving snapshot." src="assets/generated/leetcode-light.svg" width="100%">
-</picture>
-
-<sub>Generated daily from the GitHub and LeetCode APIs by a workflow in this repo. No third-party stats service, so nothing here is rate-limited or cached by someone else.</sub>
+<sub>CreaseIQ: same match, two fans, different alerts. Every number comes from ball-by-ball data; Gemini only writes the sentence, and a checker throws it out if it cites a number that isn't in the evidence.</sub>
 
 <br>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/fundamentals-dark.svg">
+  <img alt="Fundamentals: contributions, active days, streaks, commits, pull requests, LeetCode solved, and languages by code volume." src="assets/cards/fundamentals-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  Looking for full-time <b>data and AI engineering</b> roles. The fastest way to reach me is <a href="mailto:info.ghogale@gmail.com">info.ghogale@gmail.com</a>.
-</p>
+```text
+agents     LangGraph · LangChain · tool calling · RAG · agent memory · evals · Groq · Gemini
+data       PySpark · Databricks · Delta Live Tables · medallion ETL · SSIS · SSAS · DuckDB
+backend    Python · SQL · FastAPI · WebSockets · Node.js · C++
+frontend   React · Next.js · TypeScript · Flutter
+storage    PostgreSQL · Supabase · pgvector · ChromaDB · Redis · MongoDB · Firebase · AWS
+```
+
+<sub>Chart, watchlist and fundamentals are rebuilt every morning from the GitHub and LeetCode APIs by [a workflow in this repo](.github/workflows/profile-stats.yml).</sub>

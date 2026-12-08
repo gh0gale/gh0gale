@@ -29,18 +29,15 @@ jobs:
 
       - run: pip install fonttools brotli
 
-      - name: Rebuild hand-authored cards
-        run: python scripts/build_static.py
-
-      - name: Generate stats cards
+      - name: Build cards
         env:
-          # Optional: add a classic PAT (scopes: read:user, repo) as the STATS_TOKEN
-          # secret to include private-repo work. Falls back to the workflow token.
+          # Optional: a classic PAT (scopes: read:user, repo) saved as the STATS_TOKEN
+          # secret also counts private-repo work. Falls back to the workflow token.
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_LOGIN: gh0gale
           LEETCODE_USER: gh0gale
           EXCLUDE_LANGS: "Jupyter Notebook,HTML,CSS"
-        run: python scripts/generate_stats.py
+        run: python scripts/build.py
 
       - name: Commit if anything changed
         if: always()
