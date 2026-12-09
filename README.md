@@ -8,7 +8,6 @@
 <a href="https://www.linkedin.com/in/yash-ghogale/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img alt="LinkedIn" src="assets/links/linkedin-light.svg" height="44"></picture></a>
 <a href="https://leetcode.com/u/gh0gale/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/leetcode-dark.svg"><img alt="LeetCode" src="assets/links/leetcode-light.svg" height="44"></picture></a>
 <a href="mailto:info.ghogale@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg"><img alt="Email" src="assets/links/email-light.svg" height="44"></picture></a>
-<a href="https://portfolio-agent-gh0gale.vercel.app/YashGhogale_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/resume-dark.svg"><img alt="Resume" src="assets/links/resume-light.svg" height="44"></picture></a>
 </p>
 
 <img src="assets/icons/pin.svg" width="20" align="top"> &nbsp;**Mumbai, India**<br>
